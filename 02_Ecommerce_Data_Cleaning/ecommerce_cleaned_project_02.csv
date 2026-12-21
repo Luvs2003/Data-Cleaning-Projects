@@ -1,0 +1,41 @@
+OrderID,OrderDate,CustomerID,CustomerName,Product,Category,Quantity,UnitPrice,City,PaymentMethod
+1001,2026-01-12,C001,Arun,Wireless Mouse,Electronics,2.0,599.0,Chennai,UPI
+1002,2026-01-13,C002,Meena,Notebook,Stationery,5.0,45.0,Salem,Cash
+1003,2026-01-14,C003,Karthik,USB Cable,Electronics,3.0,199.0,Coimbatore,Card
+1004,2026-01-15,C004,Priya,Water Bottle,Home & Kitchen,1.0,349.0,Chennai,UPI
+1005,2026-01-16,C005,Divya,Desk Lamp,Home & Kitchen,2.0,899.0,Salem,Card
+1006,2026-01-17,C006,Rahul,Pen Set,Stationery,4.0,120.0,Madurai,Cash
+1007,2026-01-18,C007,Unknown,Bluetooth Speaker,Electronics,1.0,1499.0,Chennai,UPI
+1008,2026-01-19,C008,Sanjay,Notebook,Stationery,,45.0,Trichy,Cash
+1009,2026-01-20,C009,Anu,Yoga Mat,Sports,1.0,799.0,Coimbatore,Card
+1010,2026-01-21,C010,Vijay,Wireless Mouse,Electronics,2.0,599.0,Salem,UPI
+1011,2026-01-22,C011,Nila,Desk Lamp,Home & Kitchen,1.0,899.0,Madurai,Card
+1012,2026-01-23,C012,Ravi,Pen Set,Stationery,3.0,120.0,Chennai,Unknown
+1013,2026-01-24,C013,Kavya,Yoga Mat,Sports,2.0,799.0,Coimbatore,UPI
+1014,2026-01-25,C014,Suresh,USB Cable,Electronics,2.0,199.0,Salem,Cash
+1015,2026-01-26,C015,Asha,Water Bottle,Home & Kitchen,1.0,349.0,Madurai,Card
+1016,2026-01-27,C016,Manoj,Bluetooth Speaker,Electronics,1.0,1499.0,Trichy,UPI
+1017,2026-01-28,C017,Keerthi,Notebook,Stationery,2.0,45.0,Unknown,Cash
+1018,2026-01-29,C018,Gokul,Desk Lamp,Home & Kitchen,1.0,899.0,Chennai,Card
+1019,2026-01-30,C019,Pooja,Yoga Mat,Sports,1.0,799.0,Coimbatore,UPI
+1020,2026-01-31,C020,Hari,Pen Set,Stationery,2.0,120.0,Salem,Cash
+1021,2026-02-01,C021,Mohan,Wireless Mouse,Electronics,1.0,599.0,Madurai,UPI
+1022,2026-02-02,C022,Sneha,Water Bottle,Home & Kitchen,2.0,349.0,Trichy,Card
+1023,2026-02-03,C023,Bala,USB Cable,Electronics,1.0,199.0,Chennai,Cash
+1024,2026-02-04,C024,Lakshmi,Bluetooth Speaker,Electronics,1.0,1499.0,Salem,UPI
+1025,2026-02-05,C025,Naveen,Notebook,Stationery,3.0,45.0,Coimbatore,Cash
+1026,2026-02-06,C026,Isha,Desk Lamp,Home & Kitchen,1.0,899.0,Madurai,Card
+1027,2026-02-07,C027,Arun,Wireless Mouse,Electronics,2.0,599.0,Chennai,UPI
+1028,2026-02-08,C028,Meena,Yoga Mat,Sports,1.0,799.0,Trichy,UPI
+1029,2026-02-09,C029,Kiran,Pen Set,Stationery,2.0,120.0,Salem,Cash
+1030,2026-02-10,C030,Deepa,USB Cable,Electronics,1.0,199.0,Coimbatore,Card
+1031,2026-02-11,C031,Siva,Wireless Mouse,Electronics,1.0,599.0,Chennai,UPI
+1032,2026-02-12,C032,Renu,Notebook,Stationery,2.0,45.0,Salem,Cash
+1033,2026-02-13,C033,Ajay,Yoga Mat,Sports,1.0,799.0,Madurai,Card
+1034,2026-02-14,C034,Malar,Bluetooth Speaker,Electronics,1.0,1499.0,Trichy,UPI
+1035,2026-02-15,C035,Vimal,Water Bottle,Home & Kitchen,,349.0,Chennai,Cash
+1036,2026-02-16,C036,Sowmiya,Desk Lamp,Home & Kitchen,1.0,899.0,Salem,Card
+1037,2026-02-17,C037,Raja,USB Cable,Electronics,2.0,199.0,Coimbatore,UPI
+1038,2026-02-18,C038,Janani,Notebook,Stationery,4.0,45.0,Madurai,Cash
+1039,2026-02-19,C039,Vasu,Pen Set,Stationery,2.0,120.0,Trichy,Card
+1040,2026-02-20,C040,Nithya,Yoga Mat,Sports,1.0,799.0,Chennai,UPI

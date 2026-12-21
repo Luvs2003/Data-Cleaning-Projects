@@ -1,0 +1,41 @@
+﻿PatientID,Name,Age,Gender,BloodGroup,Diagnosis,Phone,AdmissionDate,Height_cm,Weight_kg,BillAmount
+P001,Arun Kumar,34,M,O+,Diabetes,9876543210,2026-01-05,172,74,18500
+P002,Priya Sharma,28,F,A+,Asthma,9845012367,07/01/2026,160,55,9200
+P003,Rahul Verma,45,Male,B+,Hypertension,12345,9-Jan-2026,175,82,22400
+P004,Sneha Reddy,31,Female,,Migraine,9900123456,"January 12, 2026",158,52,7600
+P005,Karthik Raj,150,M,AB+,Fracture,9789456123,2026/01/15,170,68,31000
+P006,Meena Iyer,52,Woman,O-,,9123456780,18.01.2026,155,66,15800
+P007,Vijay Anand,,Male,A-,Typhoid,98765abc10,2026-01-21,168,70,12300
+P008,Divya Nair,26,F,B+,Dengue,9012345678,23/01/2026,162,250,27500
+P009,Suresh Babu,61,M,O+,Heart Disease,9888877766,26-Jan-2026,0,77,
+P010,Lakshmi Devi,-5,Female,A+,Anemia,9765432109,2026-02-02,150,48,6400
+P011,Manoj Pillai,39,Male,,Gastritis,9654321098,04/02/2026,174,79,8900
+P004,Sneha Reddy,31,Female,,Migraine,9900123456,"January 12, 2026",158,52,7600
+P012,Anita Joseph,47,F,AB-,Thyroid,0000000000,"February 9, 2026",157,63,11200
+P013,Ramesh Gupta,55,M,B-,,9543210987,2026/02/11,169,85,
+P014,Kavya Menon,,Woman,O+,Allergy,9432109876,13.02.2026,163,57,4300
+P015,Imran Khan,42,Male,A+,Kidney Stone,,2026-02-17,178,88,36700
+P016,Pooja Singh,23,Female,B+,Appendicitis,9321098765,19/02/2026,165,54,45200
+P017,Ganesh Moorthy,68,M,,Arthritis,987654321012,23-Feb-2026,166,72,13500
+P018,Fatima Begum,36,F,O-,Malaria,9210987654,2026-03-02,159,61,10800
+P019,Deepak Rao,50,Male,AB+,Diabetes,9198765432,2026-03-05,171,90,19900
+P020,Swathi Krishnan,29,Woman,A-,,8765432109,"March 9, 2026",161,58,
+P021,Ashok Mehta,150,M,B+,Hypertension,8654321097,11/03/2026,173,81,24100
+P011,Manoj Pillai,39,Male,,Gastritis,9654321098,04/02/2026,174,79,8900
+P022,Nisha Thomas,33,F,O+,Asthma,99-ABC-1234,2026/03/16,156,50,8100
+P023,Senthil Nathan,,Male,,Fracture,8543210976,18.03.2026,180,84,29300
+P024,Rekha Das,58,Female,A+,Heart Disease,8432109765,2026-03-23,0,69,52800
+P025,Harish Chandra,-12,M,B-,Typhoid,8321097654,25-Mar-2026,167,65,11700
+P019,Deepak Rao,50,M,AB+,Diabetes,9198765432,05/03/2026,171,90,19900
+P026,Bhavani Selvam,44,F,O+,,8210987,01/04/2026,154,250,16400
+P027,Naveen Joshi,37,Male,AB-,Dengue,8109876543,"April 3, 2026",176,73,21600
+P028,Shalini Bose,30,Woman,,Migraine,7987654321,2026-04-07,164,56,
+P029,Mohan Lal,72,M,A+,Pneumonia,7876543210,10/04/2026,165,62,41000
+P030,Farah Ali,,Female,B+,Anemia,,14-Apr-2026,160,49,5900
+P031,Prakash Jain,48,Male,O-,,1111111111,2026/04/17,172,250,17300
+P032,Geetha Ramesh,55,F,,Thyroid,7765432109,21.04.2026,152,71,9800
+P027,Naveen Joshi,37,M,AB-,Dengue,8109876543,2026-04-03,176,73,21600
+P033,Santhosh Kumar,150,M,A+,Gastritis,7654321098,24/04/2026,0,76,
+P034,Ritu Agarwal,27,Woman,B+,Allergy,'+91-98,"April 27, 2026",167,59,3800
+P035,Balaji Srinivasan,41,Male,O+,Kidney Stone,7543210987,2026-04-29,174,80,33900
+P036,Anjali Kapoor,35,Female,AB+,Appendicitis,7432109876,30-Apr-2026,159,53,47500

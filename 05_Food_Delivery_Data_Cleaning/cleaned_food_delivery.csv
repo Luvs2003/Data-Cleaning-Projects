@@ -1,0 +1,41 @@
+,Unnamed: 0,OrderID,CustomerName,Restaurant,FoodItem,OrderDate,OrderTime,DeliveryDate,DeliveryPartner,OrderStatus,PaymentMode,OrderAmount,CustomerRating
+0,0,ORD1001,  Arun Kumar,A2B,Masala Dosa,2026-11-02,12:30,2026-11-02,Ravi,Delivered,UPI,₹180,5
+1,1,ORD1002,Priya Sharma  ,Domino's,Veg Pizza,03/11/2026,7:45 PM,03/11/2026,Kumar,delivered,Credit Card,"₹1,250",4
+2,2,ORD1003,Rahul  Verma,KFC,Chicken Bucket,4-Nov-2026,20.15,4-Nov-2026,Imran,DELIVERED,COD,Rs. 699,11
+3,3,ORD1004,Sneha Reddy,  Paradise Biryani,Chicken Biryani,"November 5, 2026",1:10 pm,,,Cancelled,upi,350,
+4,4,ORD1005,Karthik Raj,Burger King,Whopper Meal,2026/11/06,14:05,2026/11/06,Suresh,Completed,Cash,INR 420,3
+5,5,ORD1006,Meena Iyer,Saravana Bhavan,Mini  Meals,07.11.2026,1300 hrs,07.11.2026,,Delivered,GPay,₹220,0
+6,6,ORD1007,  Vijay Anand  ,Pizza Hut,Paneer Pizza,2026-11-08,9:20 PM,,Ravi,Out for Delivery,Card,"1,099",
+7,7,ORD1008,Divya Nair,Subway,Veggie Sub,09/11/2026,18:40,09/11/2026,Anil,Delivered,Cash on Delivery,₹ 260,five
+8,8,ORD1009,Suresh Babu,A2B,  Idli Vada,10-Nov-2026,8:15 AM,10-Nov-2026,Kumar,delivered ,Upi,120,4
+9,9,ORD1010,Lakshmi Devi,KFC,Zinger Burger,"November 11, 2026",22:00,,,Canceled,credit card,Rs 199,-1
+10,10,ORD1011,Manoj Pillai,Domino's  ,Garlic Bread,2026/11/12,7.30 pm,2026/11/12,,Delivered,UPI,₹149.00,4.5
+11,11,ORD1012,Anita Joseph,Paradise Biryani,Mutton Biryani,13.11.2026,2100 hrs,13.11.2026,Imran,Completed,Debit Card,"₹1,480",5
+12,12,ORD1005,Karthik Raj,Burger King,Whopper Meal,2026/11/06,14:05,2026/11/06,Suresh,Completed,Cash,INR 420,3
+13,13,ORD1013,Ramesh Gupta,Barbeque Nation,Family Combo,2026-11-14,20:30,2026-11-14,Suresh,Delivered,CC,"₹2,350",9
+14,14,ORD1014,Kavya  Menon,Subway,Paneer Wrap,15/11/2026,12:05 PM,,,Pending,COD,₹240,
+15,15,ORD1015,Imran Khan,  KFC  ,Popcorn Chicken,16-Nov-2026,15:45,16-Nov-2026,Anil,DELIVERED,gpay,299,4
+16,16,ORD1016,Pooja Singh,A2B,Ghee Roast,"November 17, 2026",9:00 am,,Ravi,Delivered,Cash,Rs. 160,3
+17,17,ORD1017,Ganesh Moorthy,Saravana Bhavan,South Indian  Thali,2026/11/18,13:20,2026/11/18,Kumar,delivered,Card,INR 275,10
+18,18,ORD1018,Fatima Begum,Pizza Hut,Chicken Pizza,19.11.2026,8:50 PM,19.11.2026,Imran,Delivered,UPI,₹899,4
+19,19,ORD1019,Deepak Rao  ,Burger King,French Fries,2026-11-20,1745 hrs,,,In Transit,upi,₹99,
+20,20,ORD1020,Swathi Krishnan,Domino's,Pasta,21/11/2026,19:10,21/11/2026,,Completed,Cash on Delivery,"₹1,020.50",2
+21,21,ORD1012,Anita Joseph,Paradise Biryani,Mutton Biryani,13.11.2026,2100 hrs,13.11.2026,Imran,Completed,Debit Card,"₹1,480",5
+22,22,ORD1021,Ashok Mehta,Barbeque Nation,Veg Platter,22-Nov-2026,21:25,22-Nov-2026,Anil,delivered,Credit Card,"Rs 1,750",0
+23,23,ORD1022,  Nisha Thomas,KFC,Rice Bowl,"November 23, 2026",1:40 PM,,,cancelled,UPI,210,
+24,24,ORD1023,Senthil Nathan,A2B,Curd Rice,2026/11/24,12:50,2026/11/24,Ravi,Delivered,Cash,₹110,5
+25,25,ORD1024,Rekha Das,Subway,Chicken  Sub,25.11.2026,6:35 pm,,Suresh,Delivered,GPay,₹320,-3
+26,26,ORD1025,Harish Chandra,Paradise Biryani,Egg Biryani,2026-11-26,2015 hrs,2026-11-26,Kumar,DELIVERED,cod,INR 260,4
+27,27,ORD1018,Fatima Begum ,Pizza Hut,Chicken Pizza,2026-11-19,20:50,2026-11-19,Imran,delivered,upi,899,4
+28,28,ORD1026,Bhavani Selvam,Saravana Bhavan,Pongal,27/11/2026,8:30 AM,27/11/2026,,Completed,UPI,Rs. 90,Good
+29,29,ORD1027,Naveen Joshi,Domino's,Farmhouse Pizza,28-Nov-2026,22:15,28-Nov-2026,Anil,Delivered,Card,"₹1,340",5
+30,30,ORD1028,Shalini  Bose,Burger King,Veg Burger,"November 29, 2026",4:20 PM,,,Pending,Cash,₹130,
+31,31,ORD1029,Mohan Lal,Barbeque Nation,  Dessert Box,2026/11/30,18:00,2026/11/30,Imran,delivered,CC,₹650,7
+32,32,ORD1030,Farah Ali,KFC,Chicken Wings,01.12.2026,9.45 PM,01.12.2026,Ravi,Delivered,Debit card,"INR 1,150",4
+33,33,ORD1031,Prakash Jain  ,A2B,Parotta,2026-12-02,19:55,,,Canceled,COD,140,
+34,34,ORD1027,Geetha Ramesh,Subway,Salad Bowl,03/12/2026,1:15 PM,03/12/2026,Kumar,Delivered,UPI,₹280,4
+35,35,ORD1032,Santhosh Kumar,Pizza  Hut,Veg Pizza,4-Dec-2026,2030 hrs,,Suresh,Out for delivery,Gpay,₹799,
+36,36,ORD1033,Ritu Agarwal,Paradise Biryani,Veg Biryani,"December 5, 2026",14:25,"December 5, 2026",,Delivered,cash,Rs 230,3.5
+37,37,ORD1034,Balaji Srinivasan,Saravana Bhavan,Filter Coffee,2026/12/06,7:05 am,2026/12/06,Anil,Completed,UPI,₹60,99
+38,38,ORD1035,  Anjali Kapoor  ,Barbeque Nation,Party Pack,07.12.2026,20:00,,Imran,In transit,Credit Card,"₹3,499",
+39,39,ORD1036,Joseph Antony,KFC,Chicken Bucket,2026-12-08,21:10,2026-12-08,Ravi,delivered,Card,₹699,5
